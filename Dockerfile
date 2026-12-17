@@ -1,5 +1,5 @@
 # Use golang alpine image as the builder stage
-FROM golang:1.22.4-alpine3.20 AS builder
+FROM golang:1.26-alpine AS builder
 
 # Install git and other necessary tools
 RUN apk update && apk add --no-cache git bash
